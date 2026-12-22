@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+4:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+5:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/osela-demo/_next/static/chunks/0v_zuvw8_j5di.js"
+f:I[22016,["$3","$4","$5","$e"],""]
+10:I[5014,["$3","$4","$5","$e"],"default"]
+11:I[50060,["$3","$4","$5","$e"],"ProductListing"]
+12:I[97367,["$3","$4","$5"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5"],"$18"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"mx-auto w-full max-w-7xl flex-1 px-4","children":[["$","nav",null,{"aria-label":"Навігаційний ланцюжок","className":"flex flex-wrap items-center gap-1 pt-5 text-[13px] text-muted","children":[["$","$Lf",null,{"href":"/","className":"hover:text-ink","children":"Головна"}],[["$","span","Каталог",{"className":"flex items-center gap-1","children":[["$","$L10",null,{"icon":{"name":"chevron-right","size":24,"node":[["path",{"d":"m9 18 6-6-6-6","key":"mthhwq"}]]},"className":"size-3.5","aria-hidden":true}],["$","$Lf",null,{"href":"/catalog/","className":"hover:text-ink","children":"Каталог"}]]}],["$","span","Автотовари",{"className":"flex items-center gap-1","children":[["$","$L10",null,{"icon":"$d:0:1:d:r:props:children:0:props:children:0:props:children:1:0:props:children:0:props:icon","className":"size-3.5","aria-hidden":true}],["$","span",null,{"className":"text-ink","children":"Автотовари"}]]}]]]}],["$","h1",null,{"className":"mt-3 text-3xl font-extrabold tracking-tight","children":"Автотовари"}],false,["$","div",null,{"className":"mt-6","children":["$","$L11","",{"category":"avto","initial":{"items":[{"id":"1044","sku":"OS-1044","slug":"kompresor-avtomobilnyi-z-manometrom-35-l-khv-1044","name":"Компресор автомобільний з манометром, 35 л/хв","category":"avto","brand":"Autonix","icon":"car","price":990,"wholesaleFrom":10,"tiers":[{"from":10,"price":891},{"from":30,"price":851}],"unit":"шт","availability":"in-stock","rating":4.6,"reviews":134,"specs":[["Продуктивність","35 л/хв"],["Живлення","12 В"],["Манометр","Стрілковий"]],"tags":"компрессор","seller":{"name":"Склад Оселі","city":"Київ"}},{"id":"1043","sku":"OS-1043","slug":"akumuliator-avtomobilnyi-60-a-hod-540-a-1043","name":"Акумулятор автомобільний 60 А·год, 540 А","category":"avto","brand":"Autonix","icon":"car","price":2890,"wholesaleFrom":5,"tiers":[{"from":5,"price":2600},{"from":15,"price":2490}],"unit":"шт","availability":"in-stock","rating":4.7,"reviews":97,"specs":[["Ємність","60 А·год"],["Пусковий струм","540 А"],["Полярність","Пряма"]],"tags":"аккумулятор","seller":{"name":"Партнер «Дім і Майстер»","city":"Дніпро"}},{"id":"1042","sku":"OS-1042","slug":"olyva-motorna-syntetychna-5w-30-4-l-1042","name":"Олива моторна синтетична 5W-30, 4 л","category":"avto","brand":"Autonix","icon":"car","price":1190,"wholesaleFrom":12,"tiers":[{"from":12,"price":1070},{"from":36,"price":1020}],"unit":"шт","availability":"in-stock","rating":4.8,"reviews":60,"specs":[["В’язкість","5W-30"],["Об’єм","4 л"],["Тип","Синтетична"]],"tags":"масло масло моторное","seller":{"name":"ТехноСклад Південь","city":"Одеса"}},{"id":"1045","sku":"OS-1045","slug":"nabir-avtomobilista-tros-aptechka-vohnehasnyk-znak-1045","name":"Набір автомобіліста: трос, аптечка, вогнегасник, знак","category":"avto","brand":"Autonix","icon":"car","price":790,"wholesaleFrom":10,"tiers":[{"from":10,"price":711},{"from":30,"price":679}],"unit":"шт","availability":"in-stock","rating":4.5,"reviews":31,"specs":[["Склад","4 предмети"],["Сумка","Так"],["Вогнегасник","1 кг"]],"tags":"набор","seller":{"name":"БудПостач Захід","city":"Львів"}}],"total":4,"facets":{"brands":[{"name":"Autonix","count":4}],"price":{"min":790,"max":2890}}},"initialPage":1,"subcategories":[{"slug":"avto-olyvy-ta-ridyny","name":"Оливи та рідини"},{"slug":"avto-akumuliatory","name":"Акумулятори"},{"slug":"avto-aksesuary","name":"Аксесуари"},{"slug":"avto-instrument-dlia-avto","name":"Інструмент для авто"}]}]}]]}],[["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/0v_zuvw8_j5di.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"avto","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"catalog","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Автотовари — Оселя"}],["$","meta","1",{"name":"description","content":"Будматеріали, інструменти, сантехніка, побутова техніка, освітлення та інше. Роздрібні й оптові ціни, доставка по Україні."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$a"}},"a":"$@1b","u":"$@1c","b":"KFcneuZhQjNQIOI1X4WrN"}
+14:null
+1c:true
+a:300
+a:C
+1b:0
+c:"$undefined"
+8:"$undefined"
+1a:"$undefined"
+15:"$undefined"

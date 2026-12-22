@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+4:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+5:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/osela-demo/_next/static/chunks/1jefjax9yznbz.js"
+f:I[87885,["$3","$4","$5","$e"],"ProductView"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"product":{"id":"1048","sku":"OS-1048","slug":"anker-rozpirnyi-10-100-mm-upakovka-50-sht-1048","name":"Анкер розпірний 10×100 мм, упаковка 50 шт","category":"kriplennia","brand":"Krepso","icon":"bolt","price":290,"wholesaleFrom":20,"tiers":[{"from":20,"price":261},{"from":60,"price":249}],"unit":"уп","availability":"in-stock","rating":4.2,"reviews":142,"specs":[["Розмір","10×100 мм"],["Кількість","50 шт"],["Матеріал","Оцинкована сталь"]],"images":[],"offers":[{"seller":"Склад Оселі","city":"Київ","price":290,"days":"1–2 дні","stock":"Багато"},{"seller":"БудПостач Захід","city":"Львів","price":299,"days":"2–3 дні","stock":"Є в наявності"},{"seller":"ТехноСклад Південь","city":"Одеса","price":307,"days":"3–4 дні","stock":"Є в наявності"}]},"category":{"slug":"kriplennia","name":"Кріплення і фурнітура","icon":"bolt","children":["Саморізи та дюбелі","Анкери","Меблева фурнітура","Дверна фурнітура"],"tags":"крепеж крепление саморезы шурупы дюбель анкер петля фурнитура","productCount":4},"related":[{"id":"1047","sku":"OS-1047","slug":"diubel-tsviakh-6-40-mm-upakovka-200-sht-1047","name":"Дюбель-цвях 6×40 мм, упаковка 200 шт","category":"kriplennia","brand":"Krepso","icon":"bolt","price":135,"wholesaleFrom":30,"tiers":[{"from":30,"price":122},{"from":90,"price":116}],"unit":"уп","availability":"in-stock","rating":4.3,"reviews":105,"specs":[["Розмір","6×40 мм"],["Кількість","200 шт"],["Основа","Бетон, цегла"]],"seller":{"name":"Партнер «Дім і Майстер»","city":"Дніпро"}},{"id":"1046","sku":"OS-1046","slug":"samorizy-po-derevu-3-5-35-mm-upakovka-1000-sht-1046","name":"Саморізи по дереву 3,5×35 мм, упаковка 1000 шт","category":"kriplennia","brand":"Krepso","icon":"bolt","price":169,"wholesaleFrom":30,"tiers":[{"from":30,"price":152},{"from":90,"price":145}],"unit":"уп","availability":"in-stock","rating":4.4,"reviews":68,"specs":[["Розмір","3,5×35 мм"],["Кількість","1000 шт"],["Покриття","Фосфатоване"]],"tags":"шурупы саморезы шурупы","seller":{"name":"ТехноСклад Південь","city":"Одеса"}},{"id":"1049","sku":"OS-1049","slug":"petlia-dverna-universalna-100-mm-stal-1049","name":"Петля дверна універсальна 100 мм, сталь","category":"kriplennia","brand":"Krepso","icon":"bolt","price":95,"wholesaleFrom":50,"tiers":[{"from":50,"price":86},{"from":150,"price":82}],"unit":"шт","availability":"in-stock","rating":4.9,"reviews":39,"specs":[["Матеріал","Сталь"],["Висота","100 мм"],["Тип","Універсальна"]],"seller":{"name":"БудПостач Захід","city":"Львів"}}]}],[["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/1jefjax9yznbz.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"1048","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"product","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Анкер розпірний 10×100 мм, упаковка 50 шт — Оселя"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"KFcneuZhQjNQIOI1X4WrN"}
+12:null
+1a:true
+a:300
+a:C
+19:0
+c:"$undefined"
+8:"$undefined"
+18:"$undefined"
+13:"$undefined"

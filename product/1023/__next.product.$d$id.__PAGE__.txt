@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+4:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+5:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/osela-demo/_next/static/chunks/1jefjax9yznbz.js"
+f:I[87885,["$3","$4","$5","$e"],"ProductView"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"product":{"id":"1023","sku":"OS-1023","slug":"avtomatychnyi-vymykach-1p-16-a-kharakterystyka-c-1023","name":"Автоматичний вимикач 1P 16 A, характеристика C","category":"elektryka","brand":"Elvato","icon":"plug","price":119,"wholesaleFrom":50,"tiers":[{"from":50,"price":107},{"from":150,"price":102}],"unit":"шт","availability":"in-stock","rating":4.3,"reviews":57,"specs":[["Полюсів","1"],["Номінальний струм","16 А"],["Характеристика","C"]],"tags":"автомат выключатель","images":[],"offers":[{"seller":"Партнер «Дім і Майстер»","city":"Дніпро","price":119,"days":"1–2 дні","stock":"Багато"},{"seller":"Склад Оселі","city":"Київ","price":123,"days":"2–3 дні","stock":"Є в наявності"}]},"category":{"slug":"elektryka","name":"Електротовари","icon":"plug","children":["Кабель і провід","Розетки та вимикачі","Автоматика","Подовжувачі","Датчики та комплектуючі"],"tags":"электрика электротовары кабель провод розетка выключатель автомат удлинитель","productCount":30},"related":[{"id":"1021","sku":"OS-1021","slug":"kabel-vvhnh-3-2-5-mm-mid-1021","name":"Кабель ВВГнг 3×2,5 мм², мідь","category":"elektryka","brand":"Elvato","icon":"plug","price":48,"wholesaleFrom":100,"tiers":[{"from":100,"price":43},{"from":300,"price":41}],"unit":"м","availability":"in-stock","rating":4.5,"reviews":123,"specs":[["Перетин","3×2,5 мм²"],["Матеріал жил","Мідь"],["Ізоляція","Не підтримує горіння"]],"tags":"провод","seller":{"name":"БудПостач Захід","city":"Львів"}},{"id":"1024","sku":"OS-1024","slug":"podovzhuvach-5-rozetok-3-m-iz-zazemlenniam-1024","name":"Подовжувач 5 розеток, 3 м, із заземленням","category":"elektryka","brand":"Elvato","icon":"plug","price":329,"wholesaleFrom":20,"tiers":[{"from":20,"price":296},{"from":60,"price":283}],"unit":"шт","availability":"in-stock","rating":4.2,"reviews":94,"specs":[["Розеток","5"],["Довжина","3 м"],["Навантаження","До 3500 Вт"]],"tags":"удлинитель","seller":{"name":"Склад Оселі","city":"Київ"}},{"id":"1022","sku":"OS-1022","slug":"rozetka-podviina-iz-zazemlenniam-bila-1022","name":"Розетка подвійна із заземленням, біла","category":"elektryka","brand":"Elvato","icon":"plug","price":129,"wholesaleFrom":50,"tiers":[{"from":50,"price":116},{"from":150,"price":111}],"unit":"шт","availability":"in-stock","rating":4.4,"reviews":20,"specs":[["Струм","16 А"],["Заземлення","Так"],["Монтаж","Прихований"]],"seller":{"name":"ТехноСклад Південь","city":"Одеса"}},{"id":"12650","sku":"OS-12650","slug":"datchyk-rukhu-feron-lx02-sen15-bilyi-12650","name":"Датчик руху Feron LX02 / SEN15 білий","category":"elektryka","brand":"Feron","icon":"plug","image":"https://feron.ua/image/catalog/products/22003/lx02_white.jpg","price":250,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Освітленість","<10-2000Lux"],["Колір","білий"],["Гарантія","12 місяців"],["Ступінь захисту","IP44"]],"tags":"датчик движения feron lx02/sen15 белый 814","subcategorySlug":"elektryka-datchyky-ta-komplektuiuchi","seller":{"name":"Feron","city":"Київ"}}]}],[["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/1jefjax9yznbz.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"1023","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"product","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Автоматичний вимикач 1P 16 A, характеристика C — Оселя"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"KFcneuZhQjNQIOI1X4WrN"}
+12:null
+1a:true
+a:300
+a:C
+19:0
+c:"$undefined"
+8:"$undefined"
+18:"$undefined"
+13:"$undefined"

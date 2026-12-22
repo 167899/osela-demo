@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+4:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+5:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/osela-demo/_next/static/chunks/1jefjax9yznbz.js"
+f:I[87885,["$3","$4","$5","$e"],"ProductView"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"product":{"id":"1036","sku":"OS-1036","slug":"plytka-keramichna-dlia-vannoi-30-60-sm-bila-1036","name":"Плитка керамічна для ванної 30×60 см, біла","category":"ozdoblennia","brand":"Koloro","icon":"roller","price":520,"wholesaleFrom":40,"tiers":[{"from":40,"price":468},{"from":120,"price":447}],"unit":"м²","availability":"in-stock","rating":4.6,"reviews":118,"specs":[["Розмір","30×60 см"],["Поверхня","Матова"],["Призначення","Стіни"]],"tags":"кафель кафель","images":[],"offers":[{"seller":"Склад Оселі","city":"Київ","price":520,"days":"1–2 дні","stock":"Багато"},{"seller":"ТехноСклад Південь","city":"Одеса","price":541,"days":"3–4 дні","stock":"Є в наявності"},{"seller":"БудПостач Захід","city":"Львів","price":551,"days":"2–3 дні","stock":"Є в наявності"}]},"category":{"slug":"ozdoblennia","name":"Фарби та оздоблення","icon":"roller","children":["Фарби та ґрунтовки","Підлогові покриття","Плитка","Шпалери"],"tags":"отделка краска ламинат плитка кафель шпаклевка обои пол","productCount":4},"related":[{"id":"1034","sku":"OS-1034","slug":"laminat-33-klas-8-mm-dub-naturalnyi-1034","name":"Ламінат 33 клас, 8 мм, дуб натуральний","category":"ozdoblennia","brand":"Koloro","icon":"roller","price":485,"wholesaleFrom":50,"tiers":[{"from":50,"price":437},{"from":150,"price":417}],"unit":"м²","availability":"in-stock","rating":4.8,"reviews":44,"popular":true,"specs":[["Клас","33"],["Товщина","8 мм"],["Декор","Дуб натуральний"]],"tags":"ламинат","seller":{"name":"ТехноСклад Південь","city":"Одеса"}},{"id":"1035","sku":"OS-1035","slug":"farba-inter-ierna-bila-matova-10-l-1035","name":"Фарба інтер’єрна біла матова, 10 л","category":"ozdoblennia","brand":"Koloro","icon":"roller","price":1290,"wholesaleFrom":10,"tiers":[{"from":10,"price":1160},{"from":30,"price":1110}],"unit":"шт","availability":"in-stock","rating":4.7,"reviews":81,"specs":[["Об’єм","10 л"],["Витрата","1 л на 10 м² в один шар"],["Миття","Стійка до миття"]],"tags":"краска","seller":{"name":"Партнер «Дім і Майстер»","city":"Дніпро"}},{"id":"1037","sku":"OS-1037","slug":"shpaklivka-finishna-mishok-15-kh-1037","name":"Шпаклівка фінішна, мішок 15 кг","category":"ozdoblennia","brand":"Koloro","icon":"roller","price":310,"wholesaleFrom":30,"tiers":[{"from":30,"price":279},{"from":90,"price":267}],"unit":"міш.","availability":"in-stock","rating":4.5,"reviews":15,"specs":[["Витрата","≈ 1 кг/м²"],["Вага","15 кг"],["Шар","До 2 мм"]],"tags":"шпаклевка","seller":{"name":"БудПостач Захід","city":"Львів"}}]}],[["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/1jefjax9yznbz.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"1036","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"product","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Плитка керамічна для ванної 30×60 см, біла — Оселя"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"KFcneuZhQjNQIOI1X4WrN"}
+12:null
+1a:true
+a:300
+a:C
+19:0
+c:"$undefined"
+8:"$undefined"
+18:"$undefined"
+13:"$undefined"

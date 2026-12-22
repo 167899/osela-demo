@@ -1,0 +1,99 @@
+2:"$Sreact.fragment"
+3:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+4:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+5:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/osela-demo/_next/static/chunks/1jefjax9yznbz.js"
+f:I[87885,["$3","$4","$5","$e"],"ProductView"]
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+18:"$Sreact.suspense"
+9:X
+9:C
+a:X
+10:Tef9,Вбудований шинопровід для натяжних стель Ardero CABM1004 / CABM1005 — основа сучасної магнітної трекової системи
+освітлення
+
+Вбудований шинопровід Ardero CABM1004 та CABM1005 — це професійне рішення для монтажу магнітних трекових світильників
+серії MGN у натяжні стелі. Система дозволяє створити мінімалістичне, технологічне та функціональне освітлення, де
+джерела світла легко змінюються та переміщуються без демонтажу конструкції.
+
+Це ключовий елемент для реалізації сучасних інтер’єрів у стилі мінімалізм, hi-tech, сучасна класика та комерційні
+простори преміум-рівня.
+
+Дизайн та інтеграція в інтер’єр
+
+Шинопровід має вбудований (прихований) монтаж, що дозволяє інтегрувати його врівень із натяжною стелею, створюючи
+ефект чистої геометричної лінії без зайвих елементів.
+
+Чорний колір профілю формує виразний контраст і підкреслює архітектуру простору, а також:
+
+додає інтер’єру глибини та графічності
+
+ідеально поєднується з сучасними світильниками
+
+створює ефект “дорогого” дизайнерського освітлення
+
+Система виглядає як акуратна світлова лінія, яка може бути як основним, так і акцентним елементом освітлення.
+
+Ключові переваги та особливості
+
+Вбудований монтаж у натяжну стелю — естетика без видимих кріплень
+
+Сумісність з магнітними трековими світильниками MGN
+
+Магнітна фіксація світильників — швидке встановлення та заміна
+
+Гнучкість системи — можливість змінювати розташування світильників у будь-який момент
+
+Сучасний мінімалістичний дизайн — ідеально для дизайнерських інтер’єрів
+
+Надійна робота через блок живлення LB (LB48 / LB048)
+
+Безпечна низьковольтна система
+
+Довговічність та стабільність роботи
+
+Сфери застосування
+
+Шинопровід Ardero CABM1004 / CABM1005 використовується для:
+
+квартир і приватних будинків
+
+дизайнерських інтер’єрів
+
+офісів і переговорних кімнат
+
+шоурумів і магазинів
+
+готелів, ресторанів, салонів
+
+Чому варто купити магнітний шинопровід Ardero
+
+Це основа сучасної системи освітлення, яка забезпечує:
+
+максимальну гнучкість у дизайні
+
+простоту експлуатації та модернізації
+
+естетичний вигляд без компромісів
+
+Ardero CABM1004 / CABM1005 — це технологічний фундамент для світла нового покоління.d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"product":{"id":"14539","sku":"OS-14539","slug":"shynoprovid-ardero-cabm1004-dlia-natiazhnykh-stel-vbudovanyi-2m-chornyi-14539","name":"Шинопровід Ardero CABM1004 для натяжних стель вбудований 2м чорний","category":"osvitlennia","brand":"Ardero","icon":"lamp","image":"https://feron.ua/image/catalog/81036_CABM1004/81036_CABM1004_photo1_1000x1000.jpg","price":2260,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","шинопровід"],["Тип монтажу","вбудований"],["Колекція","MGN"],["Напруга, V","48"],["Матеріал","алюміній"],["Колір","чорний"],["Розмір","2000*45*46"],["Комплектація","фронтальний екран (1), демпфер (2)"],["Ступінь захисту","IP20"],["Гарантія","24 місяці"]],"tags":"шинопровід ardero cabm1004 для натяжных потолков встроенный 2м чорний 9019","images":["https://feron.ua/image/catalog/81036_CABM1004/81036_CABM1004_photo1_1000x1000.jpg","https://feron.ua/image/catalog/81036_CABM1004/81036_CABM1004_scheme_1000x1000.jpg"],"description":"$10","subcategory":{"slug":"osvitlennia-trekove-ta-aktsentne-osvitlennia","name":"Трекове та акцентне освітлення"},"offers":[{"seller":"Feron","city":"Київ","price":2260,"days":"1–3 дні","stock":"Багато"}]},"category":{"slug":"osvitlennia","name":"Освітлення","icon":"lamp","children":["Люстри","Світильники","Трекове та акцентне освітлення","Лампи","Вуличне освітлення","Стрічки та профілі"],"tags":"освещение свет светильник лампа лампочка лента прожектор люстра","productCount":1178},"related":[{"id":"12328","sku":"OS-12328","slug":"vbudovanyi-svitylnyk-feron-dl10-pid-lampu-tytan-12328","name":"Вбудований світильник Feron DL10 під лампу титан","category":"osvitlennia","brand":"Feron","icon":"lamp","image":"https://feron.ua/image/catalog/revslider_media_folder/15112.jpg","price":65,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","вбудований"],["Тип лампи","MR16"],["Тип джерела світла","під лампу"],["Нормована гранично допустима потужність для ламп, W","50"],["Напруга, V","12"],["Матеріал","метал"],["Колір","срібло"],["Патрон","G5.3"],["Розмір","80*25 мм"],["Вбудований розмір","60 мм"],["Комплектація","без лампи"],["Кількість патронів, шт","1"],["Кількість в ящику, шт","100"],["Ступінь захисту","IP20"],["Гарантія","12 місяців"]],"tags":"встроенный светильник feron dl10 под лампу титан 107","subcategorySlug":"osvitlennia-trekove-ta-aktsentne-osvitlennia","seller":{"name":"Feron","city":"Київ"}},{"id":"12329","sku":"OS-12329","slug":"vbudovanyi-svitylnyk-feron-dl10-pid-lampu-khrom-12329","name":"Вбудований світильник Feron DL10 під лампу хром","category":"osvitlennia","brand":"Feron","icon":"lamp","image":"https://feron.ua/image/catalog/revslider_media_folder/15113.jpg","price":65,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","вбудований"],["Тип лампи","MR16"],["Тип джерела світла","під лампу"],["Нормована гранично допустима потужність для ламп, W","50"],["Напруга, V","12"],["Матеріал","метал"],["Колір","срібло"],["Патрон","G5.3"],["Розмір","80*25 мм"],["Вбудований розмір","60 мм"],["Комплектація","без лампи"],["Кількість патронів, шт","1"],["Кількість в ящику, шт","100"],["Ступінь захисту","IP20"],["Гарантія","12 місяців"]],"tags":"встроенный светильник feron dl10 под лампу хром 108","subcategorySlug":"osvitlennia-trekove-ta-aktsentne-osvitlennia","seller":{"name":"Feron","city":"Київ"}},{"id":"12336","sku":"OS-12336","slug":"vbudovanyi-svitylnyk-feron-dl13-pid-lampu-bilyi-12336","name":"Вбудований світильник Feron DL13 під лампу білий","category":"osvitlennia","brand":"Feron","icon":"lamp","image":"https://feron.ua/image/catalog/revslider_media_folder/15126.jpg","price":44,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","вбудований"],["Тип лампи","MR16"],["Тип джерела світла","Під лампу"],["Нормована гранично допустима потужність для ламп, W","50"],["Напруга, V","12"],["Матеріал","метал"],["Колір","білий"],["Патрон","G5.3"],["Розмір","80*25 мм"],["Вбудований розмір","60 мм"],["Комплектація","без лампи"],["Кількість патронів, шт","1"],["Кількість в ящику, шт","100"],["Ступінь захисту","IP20"],["Гарантія","12 місяців"]],"tags":"встроенный светильник feron dl13 под лампу белый 908","subcategorySlug":"osvitlennia-trekove-ta-aktsentne-osvitlennia","seller":{"name":"Feron","city":"Київ"}},{"id":"12467","sku":"OS-12467","slug":"vbudovanyi-svitylnyk-feron-8020-2-pid-lampu-5-multykolor-12467","name":"Вбудований світильник Feron 8020-2 під лампу 5-мультиколор","category":"osvitlennia","brand":"Feron","icon":"lamp","image":"https://feron.ua/image/catalog/revslider_media_folder/20078.jpg","price":55,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","вбудований"],["Тип лампи","MR16"],["Тип джерела світла","Під лампу"],["Напруга, V","12"],["Матеріал","метал"],["Колір","срібло"],["Патрон","G5.3"],["Розмір","90*23 мм"],["Вбудований розмір","59 мм"],["Комплектація","без лампи"],["Кількість патронів, шт","1"],["Кількість в ящику, шт","50"],["Ступінь захисту","IP20"],["Гарантія","12 місяців"]],"tags":"встроенный светильник feron 8020-2 под лампу 5-мультиколор 2787","subcategorySlug":"osvitlennia-trekove-ta-aktsentne-osvitlennia","seller":{"name":"Feron","city":"Київ"}}]}],["$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"14539","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"product","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Шинопровід Ardero CABM1004 для натяжних стель вбудований 2м чорний — Оселя"}],["$","meta","1",{"name":"description","content":"Вбудований шинопровід для натяжних стель Ardero CABM1004 / CABM1005 — основа сучасної магнітної трекової системи\nосвітлення\n\nВбудований шинопровід Ardero CABM10"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Шинопровід Ardero CABM1004 для натяжних стель вбудований 2м чорний — Оселя"}],["$","meta","4",{"property":"og:description","content":"Вбудований шинопровід для натяжних стель Ardero CABM1004 / CABM1005 — основа сучасної магнітної трекової системи\nосвітлення\n\nВбудований шинопровід Ardero CABM10"}],["$","meta","5",{"property":"og:image","content":"https://feron.ua/image/catalog/81036_CABM1004/81036_CABM1004_photo1_1000x1000.jpg"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Шинопровід Ardero CABM1004 для натяжних стель вбудований 2м чорний — Оселя"}],["$","meta","8",{"name":"twitter:description","content":"Вбудований шинопровід для натяжних стель Ardero CABM1004 / CABM1005 — основа сучасної магнітної трекової системи\nосвітлення\n\nВбудований шинопровід Ardero CABM10"}],["$","meta","9",{"name":"twitter:image","content":"https://feron.ua/image/catalog/81036_CABM1004/81036_CABM1004_photo1_1000x1000.jpg"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$a"}},"a":"$@1a","u":"$@1b","b":"KFcneuZhQjNQIOI1X4WrN"}
+1c:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/1jefjax9yznbz.js","async":true}]
+12:["$","$L1c",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+a:300
+1d:null
+a:C
+1a:0
+c:"$undefined"
+8:"$undefined"
+19:"$undefined"
+13:"$undefined"

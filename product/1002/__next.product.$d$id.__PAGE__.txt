@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+4:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+5:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/osela-demo/_next/static/chunks/1jefjax9yznbz.js"
+f:I[87885,["$3","$4","$5","$e"],"ProductView"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"product":{"id":"1002","sku":"OS-1002","slug":"hipsokarton-stinovyi-12-5-mm-1200-2500-mm-1002","name":"Гіпсокартон стіновий 12,5 мм, 1200×2500 мм","category":"budmaterialy","brand":"Budmix","icon":"brick","price":285,"wholesaleFrom":50,"tiers":[{"from":50,"price":257},{"from":150,"price":245}],"unit":"лист.","availability":"in-stock","rating":4.8,"reviews":120,"specs":[["Товщина","12,5 мм"],["Розмір листа","1200×2500 мм"],["Площа листа","3 м²"]],"tags":"гипсокартон","images":[],"offers":[{"seller":"ТехноСклад Південь","city":"Одеса","price":285,"days":"1–2 дні","stock":"Багато"},{"seller":"Партнер «Дім і Майстер»","city":"Дніпро","price":291,"days":"2–3 дні","stock":"Є в наявності"}]},"category":{"slug":"budmaterialy","name":"Будматеріали","icon":"brick","children":["Сухі суміші","Гіпсокартон","Утеплювачі","Покрівля"],"tags":"стройматериалы строительные смеси цемент гипсокартон утеплитель клей","productCount":4},"related":[{"id":"1001","sku":"OS-1001","slug":"tsement-m500-mishok-25-kh-1001","name":"Цемент М500, мішок 25 кг","category":"budmaterialy","brand":"Budmix","icon":"brick","price":189,"wholesaleFrom":40,"tiers":[{"from":40,"price":170},{"from":120,"price":163}],"unit":"міш.","availability":"in-stock","rating":4.9,"reviews":83,"popular":true,"specs":[["Марка","М500"],["Вага","25 кг"],["Застосування","Бетон, стяжка, кладка"]],"seller":{"name":"БудПостач Захід","city":"Львів"}},{"id":"1004","sku":"OS-1004","slug":"utepliuvach-mineralna-vata-100-mm-upakovka-6-m-1004","name":"Утеплювач мінеральна вата 100 мм, упаковка 6 м²","category":"budmaterialy","brand":"Budmix","icon":"brick","price":780,"wholesaleFrom":20,"tiers":[{"from":20,"price":702},{"from":60,"price":671}],"unit":"уп","availability":"in-stock","rating":4.6,"reviews":54,"specs":[["Товщина","100 мм"],["Площа в упаковці","6 м²"],["Теплопровідність","0,037 Вт/м·К"]],"tags":"утеплитель минвата","seller":{"name":"Склад Оселі","city":"Київ"}},{"id":"1003","sku":"OS-1003","slug":"klei-dlia-plytky-elastychnyi-mishok-25-kh-1003","name":"Клей для плитки еластичний, мішок 25 кг","category":"budmaterialy","brand":"Budmix","icon":"brick","price":245,"wholesaleFrom":40,"tiers":[{"from":40,"price":221},{"from":120,"price":211}],"unit":"міш.","availability":"in-stock","rating":4.7,"reviews":17,"specs":[["Вага","25 кг"],["Витрата","≈ 4 кг/м²"],["Для плитки","До 60×60 см"]],"seller":{"name":"Партнер «Дім і Майстер»","city":"Дніпро"}}]}],[["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/1jefjax9yznbz.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"1002","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"product","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Гіпсокартон стіновий 12,5 мм, 1200×2500 мм — Оселя"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"KFcneuZhQjNQIOI1X4WrN"}
+12:null
+1a:true
+a:300
+a:C
+19:0
+c:"$undefined"
+8:"$undefined"
+18:"$undefined"
+13:"$undefined"

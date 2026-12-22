@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+4:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+5:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/osela-demo/_next/static/chunks/1jefjax9yznbz.js"
+f:I[87885,["$3","$4","$5","$e"],"ProductView"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"product":{"id":"1015","sku":"OS-1015","slug":"mikrokhvylova-pich-20-l-700-vt-1015","name":"Мікрохвильова піч 20 л, 700 Вт","category":"pobutova-tekhnika","brand":"Domix","icon":"washer","price":2999,"wholesaleFrom":5,"tiers":[{"from":5,"price":2700},{"from":15,"price":2580}],"unit":"шт","availability":"in-stock","rating":4.3,"reviews":41,"specs":[["Об’єм","20 л"],["Потужність","700 Вт"],["Керування","Механічне"]],"tags":"микроволновка микроволновая печь","images":[],"offers":[{"seller":"Партнер «Дім і Майстер»","city":"Дніпро","price":2999,"days":"1–2 дні","stock":"Багато"},{"seller":"БудПостач Захід","city":"Львів","price":3089,"days":"3–4 дні","stock":"Є в наявності"},{"seller":"Склад Оселі","city":"Київ","price":3149,"days":"2–3 дні","stock":"Є в наявності"}]},"category":{"slug":"pobutova-tekhnika","name":"Побутова техніка","icon":"washer","children":["Велика техніка","Техніка для кухні","Догляд за домом","Вбудована техніка"],"tags":"бытовая техника стиральная машина холодильник микроволновка пылесос","productCount":4},"related":[{"id":"1013","sku":"OS-1013","slug":"pralna-mashyna-7-kh-invertornyi-dvyhun-1013","name":"Пральна машина 7 кг, інверторний двигун","category":"pobutova-tekhnika","brand":"Domix","icon":"washer","price":13999,"wholesaleFrom":3,"tiers":[{"from":3,"price":12600},{"from":9,"price":12040}],"unit":"шт","availability":"on-order","rating":4.5,"reviews":107,"popular":true,"specs":[["Завантаження","7 кг"],["Віджим","1200 об/хв"],["Клас енергоспоживання","A"]],"tags":"стиральная машина стиралка","seller":{"name":"БудПостач Захід","city":"Львів"}},{"id":"1014","sku":"OS-1014","slug":"kholodylnyk-dvokamernyi-310-l-no-frost-1014","name":"Холодильник двокамерний 310 л, No Frost","category":"pobutova-tekhnika","brand":"Domix","icon":"washer","price":17499,"wholesaleFrom":3,"tiers":[{"from":3,"price":15750},{"from":9,"price":15050}],"unit":"шт","availability":"in-stock","rating":4.4,"reviews":144,"specs":[["Об’єм","310 л"],["Система","No Frost"],["Висота","185 см"]],"seller":{"name":"ТехноСклад Південь","city":"Одеса"}},{"id":"1016","sku":"OS-1016","slug":"pylosos-bezmishkovyi-2000-vt-1016","name":"Пилосос безмішковий 2000 Вт","category":"pobutova-tekhnika","brand":"Domix","icon":"washer","price":3299,"wholesaleFrom":5,"tiers":[{"from":5,"price":2970},{"from":15,"price":2840}],"unit":"шт","availability":"in-stock","rating":4.2,"reviews":78,"specs":[["Потужність","2000 Вт"],["Пилозбірник","Контейнер 2 л"],["Фільтр","HEPA"]],"tags":"пылесос","seller":{"name":"Склад Оселі","city":"Київ"}}]}],[["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/1jefjax9yznbz.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"1015","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"product","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Мікрохвильова піч 20 л, 700 Вт — Оселя"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"KFcneuZhQjNQIOI1X4WrN"}
+12:null
+1a:true
+a:300
+a:C
+19:0
+c:"$undefined"
+8:"$undefined"
+18:"$undefined"
+13:"$undefined"

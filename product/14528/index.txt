@@ -1,0 +1,112 @@
+1:"$Sreact.fragment"
+2:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+3:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+4:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+5:I[84442,["$2","$3","$4"],"SiteHeader"]
+6:I[39756,["$2","$3","$4"],"default"]
+7:I[37457,["$2","$3","$4"],"default"]
+8:I[22016,["$2","$3","$4"],""]
+16:I[68027,["$2","$3","$4"],"default",1]
+:HL["/osela-demo/_next/static/chunks/2dg3awxc0yor9.css","style"]
+:HL["/osela-demo/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/osela-demo/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+10:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L14","p":false,"v":null}}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"14528","s":[]},"h":512,"d":{"r":"$L12","p":false,"v":"$10"},"c":"$Q13"}]]
+e:[["children",{"s":"product","h":512,"d":{"r":"$Lf","p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","product","14528",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/osela-demo/_next/static/chunks/2dg3awxc0yor9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/3qv9svyymtfew.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/osela-demo/_next/static/chunks/0006bs_h09hu-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"uk","className":"FVC5Iq_variable h-full antialiased","children":["$","body",null,{"className":"flex min-h-full flex-col font-sans","children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"mt-16 border-t border-line bg-surface","children":[["$","div",null,{"className":"mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]","children":[["$","div",null,{"children":[["$","span",null,{"className":"flex items-center gap-2 ","children":[["$","svg",null,{"viewBox":"0 0 32 32","className":"size-8","aria-hidden":true,"children":[["$","rect",null,{"width":"32","height":"32","rx":"9","className":"fill-brand"}],["$","path",null,{"d":"M7.5 16.2 16 8.5l8.5 7.7","fill":"none","stroke":"#fff","strokeWidth":"2.4","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M11 17.5V23h10v-5.5","fill":"none","stroke":"#fff","strokeWidth":"2.4","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","span",null,{"className":"text-[22px] font-extrabold tracking-tight","children":"Оселя"}]]}],["$","p",null,{"className":"mt-3 max-w-xs text-sm text-muted","children":"Усе для дому, ремонту та будівництва — для родин, майстрів і компаній."}],["$","a",null,{"href":"tel:0800000000","className":"mt-4 block text-lg font-bold hover:text-brand","children":"0 800 000 000"}],["$","p",null,{"className":"text-xs text-muted","children":"Щодня з 8:00 до 20:00"}]]}],[["$","nav","Покупцям",{"aria-label":"Покупцям","children":[["$","h2",null,{"className":"text-sm font-bold","children":"Покупцям"}],["$","ul",null,{"className":"mt-3 space-y-2 text-sm text-muted","children":[["$","li","Каталог",{"children":["$","$L8",null,{"href":"/catalog/","className":"hover:text-ink","children":"Каталог"}]}],["$","li","Доставка і оплата",{"children":["$","$L8",null,{"href":"/#delivery","className":"hover:text-ink","children":"Доставка і оплата"}]}],["$","li","Обране",{"children":["$","$L8",null,{"href":"/favorites/","className":"hover:text-ink","children":"Обране"}]}],["$","li","Мої замовлення",{"children":["$","$L8",null,{"href":"/account/","className":"hover:text-ink","children":"Мої замовлення"}]}]]}]]}],["$","nav","Бізнесу",{"aria-label":"Бізнесу","children":[["$","h2",null,{"className":"text-sm font-bold","children":"Бізнесу"}],["$","ul",null,{"className":"mt-3 space-y-2 text-sm text-muted","children":[["$","li","Оптові ціни",{"children":["$","$L8",null,{"href":"/business/","className":"hover:text-ink","children":"Оптові ціни"}]}],["$","li","Швидке замовлення",{"children":["$","$L8",null,{"href":"/business/#quick-order","className":"hover:text-ink","children":"Швидке замовлення"}]}],["$","li","Кабінет компанії",{"children":"$L9"}],"$La"]}]]}],"$Lb"]]}],"$Lc"]}],"$Ld"]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L15","p":false,"v":null}},"m":"$undefined","G":["$16",["$L17"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"KFcneuZhQjNQIOI1X4WrN"}
+18:I[42977,["$2","$3","$4"],"AssistantWidget"]
+1a:I[97367,["$2","$3","$4"],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[97367,["$2","$3","$4"],"$1d"]
+20:"MetadataBoundary"
+21:I[97367,["$2","$3","$4"],"$20"]
+9:["$","$L8",null,{"href":"/account/","className":"hover:text-ink","children":"Кабінет компанії"}]
+a:["$","li","Стати партнером",{"children":["$","$L8",null,{"href":"/business/","className":"hover:text-ink","children":"Стати партнером"}]}]
+b:["$","nav","Допомога",{"aria-label":"Допомога","children":[["$","h2",null,{"className":"text-sm font-bold","children":"Допомога"}],["$","ul",null,{"className":"mt-3 space-y-2 text-sm text-muted","children":[["$","li","Запитати помічника",{"children":["$","$L8",null,{"href":"/#assistant","className":"hover:text-ink","children":"Запитати помічника"}]}],["$","li","Кошик",{"children":["$","$L8",null,{"href":"/cart/","className":"hover:text-ink","children":"Кошик"}]}],["$","li","Пошук",{"children":["$","$L8",null,{"href":"/search/","className":"hover:text-ink","children":"Пошук"}]}]]}]]}]
+c:["$","div",null,{"className":"border-t border-line","children":["$","p",null,{"className":"mx-auto max-w-7xl px-4 py-4 text-xs text-muted","children":["© 2026 Оселя. Демо-версія: товари, ціни, бренди та продавці вигадані","; дані зберігаються лише у вашому браузері."]}]}]
+d:["$","$L18",null,{}]
+f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+14:["$","$1","c",{"children":["$L19",[["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/1jefjax9yznbz.js","async":true,"nonce":"$undefined"}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":"$L22"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/osela-demo/_next/static/chunks/2dg3awxc0yor9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+23:"/osela-demo/_next/static/chunks/1jefjax9yznbz.js"
+24:I[87885,["$2","$3","$4","$23"],"ProductView"]
+10:C
+25:Tf46,Лінійний світлодіодний світильник Ardero AL4025 — сучасне LED освітлення для офісів, магазинів і комерційних просторів
+
+Потрібне ефективне лінійне LED освітлення для офісу або магазину?
+Світлодіодний світильник Ardero AL4025 — це професійне рішення для створення сучасних лінійних систем освітлення в
+адміністративних, торгових і комерційних приміщеннях.
+
+Модель дозволяє реалізувати безперервні світлові лінії, які формують стильний простір, підкреслюють архітектуру
+інтер’єру та забезпечують рівномірне якісне освітлення без темних зон.
+
+Ключові переваги лінійного LED світильника Ardero
+
+•
+Лінійне LED освітлення нового покоління
+Ідеально підходить для офісів, магазинів, шоурумів, торгових центрів
+
+•
+Модульна система — створення світлових ліній
+Можливість об’єднання світильників у безперервні LED лінії
+
+•
+Суцільний розсіювач без стиків до 12 метрів
+Завдяки аксесуару LD4026 (придбається окремо) — ідеальне рішення для дизайнерських проєктів
+
+•
+Лаконічний сучасний дизайн
+Мінімалізм, який підходить під modern, office, commercial, loft інтер’єри
+
+•
+Простий і швидкий монтаж
+Зручна установка та масштабування системи освітлення
+
+•
+Рівномірне світло без мерехтіння
+Комфорт для очей при тривалій роботі в офісі
+
+Де використовувати лінійні LED світильники
+
+Ardero AL4025 — оптимальний вибір для:
+
+• ✔️ офісного освітлення (open space, кабінети)
+
+• ✔️ освітлення магазинів і торгових площ
+
+• ✔️ шоурумів і виставкових просторів
+
+• ✔️ адміністративних будівель
+
+• ✔️ комерційних інтер’єрів
+
+• ✔️ коридорів і зон загального користування
+
+Чому варто купити Ardero AL4025
+
+• ✔️ Лінійний LED світильник для офісу і бізнесу
+
+• ✔️ Можливість створення безперервних світлових ліній
+
+• ✔️ Сучасний дизайн для комерційних просторів
+
+• ✔️ Енергоефективне освітлення
+
+• ✔️ Надійна конструкція з алюмінію
+
+• ✔️ Розширена гарантія — 3 роки
+
+⚡ Ardero AL4025 — ідеальна геометрія світла у вашому просторі
+
+Обирайте лінійний світлодіодний світильник Ardero AL4025, якщо вам потрібне сучасне, рівномірне та масштабоване LED
+освітлення для офісу або комерційного об’єкта.
+
+Замовляйте зараз і створюйте стильні світлові лінії без обмежень — від мінімалізму до складних дизайнерських
+рішень.19:["$","$L24",null,{"product":{"id":"14528","sku":"OS-14528","slug":"svitlodiodnyi-svitylnyk-ardero-al4025-48vt-4000k-chornyi-14528","name":"Світлодіодний світильник Ardero AL4025 48Вт 4000K чорний","category":"osvitlennia","brand":"Ardero","icon":"lamp","image":"https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/80880_AL4025_photo1_1000x1000.jpg","price":2180,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","лінійний"],["Використання","офіс"],["Тип монтажу","накладний"],["Тип джерела світла","LED"],["Потужність в робочому режимі Pon, W","48"],["Діапазон напруг, V","180-265"],["Напруга, V","230"],["Світловий потік, lm","4800"],["Корельована колірна температура, K","4000"],["Матеріал","алюміній"],["Колір свічення","нейтральний"],["Колір","чорний"],["Індекс кольоропередачі, CRI",">80"],["Джерело живлення","від мережі"],["Розмір","1180*68*50 мм"],["Матеріал розсіювача","полікарбонат"],["Форма світильника","лінійна"],["Дистанційний пульт","ні"],["Кількість в ящику, шт","10"],["Функція діммування","ні"],["Ступінь захисту","IP20"],["Гарантія","36 місяців"],["Клас енергоефективності","F"],["Строк служби L70B50, години","25000"]],"tags":"светодиодный светильник ardero al4025 48вт 4000k черный 8832","images":["https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/80880_AL4025_photo1_1000x1000.jpg","https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/AL4025_80880_1.jpg","https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/AL4025_80880_2.jpg","https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/AL4025_80880_3.jpg","https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/AL4025_80880_4.jpg","https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/80880_AL4025_ERP_1000x1000.jpg","https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/81880_AL4025-L_interior_1000x1000.jpg","https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/80880_AL4025_scheme_1000x1000.jpg","https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/80880_AL4025_baner_1000x1000.jpg"],"description":"$25","subcategory":{"slug":"osvitlennia-svitylnyky","name":"Світильники"},"offers":[{"seller":"Feron","city":"Київ","price":2180,"days":"1–3 дні","stock":"Багато"}]},"category":{"slug":"osvitlennia","name":"Освітлення","icon":"lamp","children":["Люстри","Світильники","Трекове та акцентне освітлення","Лампи","Вуличне освітлення","Стрічки та профілі"],"tags":"освещение свет светильник лампа лампочка лента прожектор люстра","productCount":1178},"related":[{"id":"12345","sku":"OS-12345","slug":"vbudovanyi-svitylnyk-feron-dl308-pid-lampu-zoloto-12345","name":"Вбудований світильник Feron DL308 під лампу золото","category":"osvitlennia","brand":"Feron","icon":"lamp","image":"https://feron.ua/image/data/products/15067/308_3.jpg","price":104,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","вбудований"],["Тип лампи","MR16"],["Тип джерела світла","Під лампу"],["Нормована гранично допустима потужність для ламп, W","50"],["Напруга, V","12"],["Матеріал","метал"],["Колір","золото"],["Патрон","G5.3"],["Розмір","82*22 мм"],["Вбудований розмір","67 мм"],["Комплектація","без лампи"],["Кількість патронів, шт","1"],["Кількість в ящику, шт","100"],["Ступінь захисту","IP20"],["Гарантія","12 місяців"]],"tags":"встроенный светильник feron dl308 под лампу золото 80","subcategorySlug":"osvitlennia-svitylnyky","seller":{"name":"Feron","city":"Київ"}},{"id":"12453","sku":"OS-12453","slug":"vbudovanyi-svitylnyk-feron-dl102-bk-pid-lampu-prozoryi-chornyi-12453","name":"Вбудований світильник Feron DL102-BK під лампу прозорий чорний","category":"osvitlennia","brand":"Feron","icon":"lamp","image":"https://feron.ua/image/data/products/28447/102.jpg","price":483,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","вбудований"],["Тип лампи","MR16"],["Тип джерела світла","Під лампу"],["Нормована гранично допустима потужність для ламп, W","50"],["Напруга, V","12"],["Матеріал","алюміній"],["Колір","чорний"],["Патрон","G5.3"],["Розмір","88*30 мм"],["Вбудований розмір","55 мм"],["Комплектація","без лампи"],["Кількість патронів, шт","1"],["Кількість в ящику, шт","30"],["Ступінь захисту","IP20"],["Гарантія","12 місяців"]],"tags":"встроенный светильник feron dl102-bk под лампу прозрачный черный 4398","subcategorySlug":"osvitlennia-svitylnyky","seller":{"name":"Feron","city":"Київ"}},{"id":"12458","sku":"OS-12458","slug":"vbudovanyi-svitylnyk-feron-dl103-c-pid-lampu-prozoryi-khrom-12458","name":"Вбудований світильник Feron DL103-C під лампу прозорий хром","category":"osvitlennia","brand":"Feron","icon":"lamp","image":"https://feron.ua/image/data/products/28449/103%20Cr.jpg","price":423,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","вбудований"],["Тип лампи","MR16"],["Тип джерела світла","Під лампу"],["Нормована гранично допустима потужність для ламп, W","50"],["Напруга, V","12"],["Матеріал","алюміній"],["Колір","срібло"],["Патрон","G5.3"],["Розмір","98*32 мм"],["Вбудований розмір","59 мм"],["Комплектація","без лампи"],["Кількість патронів, шт","1"],["Кількість в ящику, шт","30"],["Ступінь захисту","IP20"],["Гарантія","12 місяців"]],"tags":"встроенный светильник feron dl103-c под лампу прозрачный хром 4402","subcategorySlug":"osvitlennia-svitylnyky","seller":{"name":"Feron","city":"Київ"}},{"id":"12478","sku":"OS-12478","slug":"vbudovanyi-svitylnyk-feron-8060-2-pid-lampu-5-multykolor-12478","name":"Вбудований світильник Feron 8060-2 під лампу 5-мультиколор","category":"osvitlennia","brand":"Feron","icon":"lamp","image":"https://feron.ua/image/data/products/20114/8060-2%203.jpg","price":135,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Тип світильника","вбудований"],["Тип лампи","MR16"],["Тип джерела світла","Під лампу"],["Напруга, V","12"],["Матеріал","метал"],["Колір","срібло"],["Патрон","G5.3"],["Розмір","90*23 мм"],["Вбудований розмір","60 мм"],["Комплектація","без лампи"],["Кількість патронів, шт","1"],["Кількість в ящику, шт","50"],["Ступінь захисту","IP20"],["Гарантія","12 місяців"]],"tags":"встроенный светильник feron 8060-2 под лампу 5-мультиколор 2794","subcategorySlug":"osvitlennia-svitylnyky","seller":{"name":"Feron","city":"Київ"}}]}]
+1f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:null
+22:[["$","title","0",{"children":"Світлодіодний світильник Ardero AL4025 48Вт 4000K чорний — Оселя"}],["$","meta","1",{"name":"description","content":"Лінійний світлодіодний світильник Ardero AL4025 — сучасне LED освітлення для офісів, магазинів і комерційних просторів\n\nПотрібне ефективне лінійне LED освітленн"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Світлодіодний світильник Ardero AL4025 48Вт 4000K чорний — Оселя"}],["$","meta","4",{"property":"og:description","content":"Лінійний світлодіодний світильник Ardero AL4025 — сучасне LED освітлення для офісів, магазинів і комерційних просторів\n\nПотрібне ефективне лінійне LED освітленн"}],["$","meta","5",{"property":"og:image","content":"https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/80880_AL4025_photo1_1000x1000.jpg"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Світлодіодний світильник Ardero AL4025 48Вт 4000K чорний — Оселя"}],["$","meta","8",{"name":"twitter:description","content":"Лінійний світлодіодний світильник Ardero AL4025 — сучасне LED освітлення для офісів, магазинів і комерційних просторів\n\nПотрібне ефективне лінійне LED освітленн"}],["$","meta","9",{"name":"twitter:image","content":"https://feron.ua/image/catalog/80880_AL4025%2048W%204000K/80880_AL4025_photo1_1000x1000.jpg"}]]

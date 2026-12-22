@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+4:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+5:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/osela-demo/_next/static/chunks/1jefjax9yznbz.js"
+f:I[87885,["$3","$4","$5","$e"],"ProductView"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"product":{"id":"1011","sku":"OS-1011","slug":"unitaz-kompakt-iz-sydinniam-soft-close-1011","name":"Унітаз-компакт із сидінням soft-close","category":"santekhnika","brand":"Aquora","icon":"shower","price":4990,"wholesaleFrom":5,"tiers":[{"from":5,"price":4490},{"from":15,"price":4290}],"unit":"шт","availability":"in-stock","rating":4.7,"reviews":33,"specs":[["Випуск","Горизонтальний"],["Злив","Подвійний 3/6 л"],["Сидіння","Soft-close"]],"tags":"унитаз","images":[],"offers":[{"seller":"Партнер «Дім і Майстер»","city":"Дніпро","price":4990,"days":"1–2 дні","stock":"Багато"},{"seller":"Склад Оселі","city":"Київ","price":5289,"days":"2–3 дні","stock":"Є в наявності"}]},"category":{"slug":"santekhnika","name":"Сантехніка","icon":"shower","children":["Змішувачі","Ванни та душові","Унітази","Труби та фітинги"],"tags":"сантехника смеситель кран унитаз душ ванна","productCount":4},"related":[{"id":"1009","sku":"OS-1009","slug":"zmishuvach-dlia-kukhni-z-hnuchkym-vylyvom-khrom-1009","name":"Змішувач для кухні з гнучким виливом, хром","category":"santekhnika","brand":"Aquora","icon":"shower","price":1890,"wholesaleFrom":10,"tiers":[{"from":10,"price":1700},{"from":30,"price":1630}],"unit":"шт","availability":"in-stock","rating":4.9,"reviews":99,"popular":true,"specs":[["Тип","Одноважільний"],["Покриття","Хром"],["Картридж","Керамічний 35 мм"]],"tags":"кран смеситель кран","seller":{"name":"БудПостач Захід","city":"Львів"}},{"id":"1010","sku":"OS-1010","slug":"zmishuvach-dlia-vanny-z-dushovym-naborom-1010","name":"Змішувач для ванни з душовим набором","category":"santekhnika","brand":"Aquora","icon":"shower","price":2690,"wholesaleFrom":10,"tiers":[{"from":10,"price":2420},{"from":30,"price":2310}],"unit":"шт","availability":"in-stock","rating":4.8,"reviews":136,"specs":[["Тип","Одноважільний"],["Покриття","Хром"],["Комплект","Лійка, шланг, тримач"]],"tags":"кран смеситель кран","seller":{"name":"ТехноСклад Південь","city":"Одеса"}},{"id":"1012","sku":"OS-1012","slug":"dushova-systema-z-tropichnym-dushem-i-termostatom-1012","name":"Душова система з тропічним душем і термостатом","category":"santekhnika","brand":"Aquora","icon":"shower","price":5490,"wholesaleFrom":5,"tiers":[{"from":5,"price":4940},{"from":15,"price":4720}],"unit":"шт","availability":"on-order","rating":4.6,"reviews":70,"specs":[["Покриття","Хром"],["Верхній душ","250 мм"],["Термостат","Так"]],"tags":"душ душевая система","seller":{"name":"Склад Оселі","city":"Київ"}}]}],[["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/1jefjax9yznbz.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"1011","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"product","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Унітаз-компакт із сидінням soft-close — Оселя"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"KFcneuZhQjNQIOI1X4WrN"}
+12:null
+1a:true
+a:300
+a:C
+19:0
+c:"$undefined"
+8:"$undefined"
+18:"$undefined"
+13:"$undefined"

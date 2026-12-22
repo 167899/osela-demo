@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/osela-demo/_next/static/chunks/3qv9svyymtfew.js"
+4:"/osela-demo/_next/static/chunks/0_qzlh06jopwx.js"
+5:"/osela-demo/_next/static/chunks/0006bs_h09hu-.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/osela-demo/_next/static/chunks/1jefjax9yznbz.js"
+f:I[87885,["$3","$4","$5","$e"],"ProductView"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"product":{"id":"1019","sku":"OS-1019","slug":"led-strichka-5-m-12-v-z-blokom-zhyvlennia-1019","name":"LED-стрічка 5 м, 12 В, з блоком живлення","category":"osvitlennia","brand":"Lumera","icon":"lamp","price":449,"wholesaleFrom":20,"tiers":[{"from":20,"price":404},{"from":60,"price":386}],"unit":"шт","availability":"in-stock","rating":4.7,"reviews":49,"specs":[["Довжина","5 м"],["Напруга","12 В"],["Світло","Нейтральне біле"]],"tags":"лента светодиодная","images":[],"offers":[{"seller":"Партнер «Дім і Майстер»","city":"Дніпро","price":449,"days":"1–2 дні","stock":"Багато"},{"seller":"БудПостач Захід","city":"Львів","price":458,"days":"3–4 дні","stock":"Є в наявності"},{"seller":"Склад Оселі","city":"Київ","price":467,"days":"2–3 дні","stock":"Є в наявності"},{"seller":"ТехноСклад Південь","city":"Одеса","price":471,"days":"4–5 дні","stock":"Є в наявності"}]},"category":{"slug":"osvitlennia","name":"Освітлення","icon":"lamp","children":["Люстри","Світильники","Трекове та акцентне освітлення","Лампи","Вуличне освітлення","Стрічки та профілі"],"tags":"освещение свет светильник лампа лампочка лента прожектор люстра","productCount":1178},"related":[{"id":"1017","sku":"OS-1017","slug":"svitylnyk-stelovyi-led-36-vt-4000-k-1017","name":"Світильник стельовий LED 36 Вт, 4000 K","category":"osvitlennia","brand":"Lumera","icon":"lamp","price":749,"oldPrice":899,"wholesaleFrom":20,"tiers":[{"from":20,"price":674},{"from":60,"price":644}],"unit":"шт","availability":"in-stock","rating":4.9,"reviews":115,"popular":true,"specs":[["Потужність","36 Вт"],["Колірна температура","4000 K"],["Діаметр","400 мм"]],"tags":"светильник","seller":{"name":"БудПостач Захід","city":"Львів"}},{"id":"1020","sku":"OS-1020","slug":"prozhektor-vulychnyi-led-50-vt-ip65-1020","name":"Прожектор вуличний LED 50 Вт, IP65","category":"osvitlennia","brand":"Lumera","icon":"lamp","price":599,"wholesaleFrom":20,"tiers":[{"from":20,"price":539},{"from":60,"price":515}],"unit":"шт","availability":"in-stock","rating":4.6,"reviews":86,"specs":[["Потужність","50 Вт"],["Світловий потік","4500 лм"],["Захист","IP65"]],"seller":{"name":"Склад Оселі","city":"Київ"}},{"id":"1018","sku":"OS-1018","slug":"led-lampa-e27-10-vt-4000-k-1018","name":"LED-лампа E27, 10 Вт, 4000 K","category":"osvitlennia","brand":"Lumera","icon":"lamp","price":59,"wholesaleFrom":100,"tiers":[{"from":100,"price":53},{"from":300,"price":51}],"unit":"шт","availability":"in-stock","rating":4.8,"reviews":12,"specs":[["Потужність","10 Вт"],["Цоколь","E27"],["Світловий потік","900 лм"]],"tags":"лампочка лампа лампочка","seller":{"name":"ТехноСклад Південь","city":"Одеса"}},{"id":"12317","sku":"OS-12317","slug":"svitlodiodna-lampa-feron-filament-lb-68-4vt-e14-2700k-12317","name":"Світлодіодна лампа Feron Filament LB-68 4Вт E14 2700K димерна","category":"osvitlennia","brand":"Feron","icon":"lamp","image":"https://feron.ua/image/catalog/01640/25651.jpg","price":110,"wholesaleFrom":0,"tiers":[],"unit":"шт","availability":"in-stock","rating":0,"reviews":0,"specs":[["Цоколь","E14"],["Формфактор","С-тип"],["Колекція","Filament"],["Потужність в робочому режимі Pon, W","4"],["Напруга, V","230"],["Світловий потік, lm","400"],["Корельована колірна температура, K","2700"],["Індекс кольоропередачі, CRI","≥80"],["Кут випромінення","300°"],["Матеріал","скло"],["Колір колби","прозорий"],["Розмір","ø35х100 мм"],["Функція діммування","так"],["Сумісність з димерами","так"],["Клас енергоефективності","F"],["Гарантія","24 місяці"],["Строк служби L70B50, години","25000"]],"tags":"светодиодная лампа feron filament lb-68 4вт e14 2700k диммируемая 4969","subcategorySlug":"osvitlennia-lampy","seller":{"name":"Feron","city":"Київ"}}]}],[["$","script","script-0",{"src":"/osela-demo/_next/static/chunks/1jefjax9yznbz.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"1019","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"product","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LED-стрічка 5 м, 12 В, з блоком живлення — Оселя"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"KFcneuZhQjNQIOI1X4WrN"}
+12:null
+1a:true
+a:300
+a:C
+19:0
+c:"$undefined"
+8:"$undefined"
+18:"$undefined"
+13:"$undefined"
