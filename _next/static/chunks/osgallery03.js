@@ -231,7 +231,9 @@
   html:has(dialog.ose-lightbox[open]){overflow:hidden}
   dialog.ose-lightbox{position:fixed;margin:auto;padding:0;border:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#15191f;color:white}
   dialog.ose-lightbox::backdrop{background:#15191f}
-  .ose-lightbox[open]{display:grid;grid-template-rows:56px minmax(0,1fr) 52px}
+  .ose-lightbox[open]{display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden;grid-template-rows:56px minmax(0,1fr) 52px}
+  .ose-lightbox>*,.ose-lightbox header strong{min-width:0}
+  .ose-lightbox header button{flex:none}
   .ose-lightbox header{display:flex;align-items:center;padding:0 14px;gap:14px;background:#15191f;color:white}
   .ose-lightbox strong{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
   .ose-lightbox button{border:0;border-radius:50%;width:40px;height:40px;background:#292f36;color:white;font-size:26px;cursor:pointer;line-height:1}
@@ -254,7 +256,7 @@
   .ose-lightbox .ose-stage button:is(:hover,:focus-visible){background-color:#fff9;box-shadow:0 0 0 1px #364c6030,0 5px 18px #19344a38}
   .ose-lightbox .ose-stage button:focus-visible{outline:2px solid #ff8000;outline-offset:3px}
   .ose-lightbox .ose-stage button[hidden]{display:none}
-  .ose-stage>img{width:100%;height:100%;object-fit:contain}
+  .ose-stage>img{width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center}
   .ose-stage>.ose-viewer{width:min(96vw,calc(100dvh - 108px));aspect-ratio:1;max-height:none;cursor:default}
   .ose-stage>.ose-viewer:after{display:none}
   dialog.ose-lightbox .ose-stage>.ose-viewer[data-demo-photo]::before{width:96%!important}
