@@ -237,6 +237,16 @@
   .ose-lightbox button{border:0;border-radius:50%;width:40px;height:40px;background:#292f36;color:white;font-size:26px;cursor:pointer;line-height:1}
   .ose-lightbox button:hover{background:#454d57}
   .ose-lightbox .ose-stage{display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr);background:white;overflow:hidden;touch-action:pan-y pinch-zoom}
+  .ose-lightbox .ose-stage{position:relative;user-select:none;-webkit-user-select:none}
+  .ose-stage[data-many]{cursor:grab}
+  .ose-stage[data-many]:active{cursor:grabbing}
+  .ose-lightbox .ose-stage button{position:absolute;bottom:clamp(12px,3vw,32px);z-index:3;width:clamp(46px,5vw,60px);height:clamp(46px,5vw,60px);background:#202831ee;border:2px solid white;box-shadow:0 3px 14px #0004;display:grid;place-items:center;font-size:0}
+  .ose-stage button:first-of-type{left:clamp(12px,3vw,32px)}
+  .ose-stage button:last-of-type{right:clamp(12px,3vw,32px)}
+  .ose-stage button:before{content:"";width:14px;height:14px;border:solid currentColor;border-width:0 3px 3px 0;transform:translateX(12%) rotate(135deg)}
+  .ose-stage button:last-of-type:before{transform:translateX(-12%) rotate(-45deg)}
+  .ose-lightbox .ose-stage button:is(:hover,:focus-visible){background:#ff8000;color:#15191f}
+  .ose-lightbox .ose-stage button[hidden]{display:none}
   .ose-stage>img{width:100%;height:100%;object-fit:contain}
   .ose-stage>.ose-viewer{width:min(96vw,calc(100dvh - 108px));aspect-ratio:1;max-height:none;cursor:default}
   .ose-stage>.ose-viewer:after{display:none}
@@ -282,7 +292,7 @@
       const item=src?new Image():frame.cloneNode(true);
       if(src){item.alt=title;item.referrerPolicy='no-referrer';item.src=src}
       else{item.removeAttribute('role');item.removeAttribute('tabindex');item.querySelectorAll('button').forEach(b=>b.remove())}
-      stage.replaceChildren(item);
+      if(stage.firstElementChild)stage.firstElementChild.replaceWith(item);else stage.append(item,prev,next);
       dialog.querySelector('nav span').textContent=(index+1)+' / '+total;
     }
     close.onclick=()=>dialog.close();
@@ -290,7 +300,22 @@
     next.onclick=()=>draw(1);
     dialog.onkeydown=e=>{if(e.key==='ArrowRight')draw(1);if(e.key==='ArrowLeft')draw(-1)};
     let start;
-    stage.ontouchstart=e=>{start=e.touches.length===1?e.touches[0].clientX:null};
+    stage.toggleAttribute('data-many',total>1);
+    stage.ondragstart=e=>e.preventDefault();
+    let drag=null;
+    stage.onpointerdown=e=>{
+      if(total<2||e.pointerType!=='mouse'||e.button!==0||e.target.closest('button'))return;
+      drag={x:e.clientX,y:e.clientY};
+      stage.setPointerCapture(e.pointerId);
+    };
+    stage.onlostpointercapture=stage.onpointercancel=()=>{drag=null};
+    stage.onpointerup=e=>{
+      if(!drag||e.pointerType!=='mouse')return;
+      const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+      drag=null;
+      if(Math.abs(dx)>=40&&Math.abs(dx)>Math.abs(dy))draw(dx<0?1:-1);
+    };
+    stage.ontouchstart=e=>{start=!e.target.closest("button")&&e.touches.length===1?e.touches[0].clientX:null};
     stage.ontouchend=e=>{if(start!=null){const delta=e.changedTouches[0].clientX-start;if(Math.abs(delta)>50)draw(delta<0?1:-1)}start=null};
     dialog.onclose=()=>{dialog.remove();if(frame.isConnected){thumbs[index]?.click();frame.focus({preventScroll:true})}};
     document.body.append(dialog);draw(0);dialog.showModal();
