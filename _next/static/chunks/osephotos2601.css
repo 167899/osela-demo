@@ -72,3 +72,18 @@ main>section:first-child>div.bg-brand-soft:has(>h1)>div:last-child>a{padding-inl
 [data-demo-photo="1047"],article:has(h3>a[href$="/product/1047/"])>div.bg-sand:first-child{--sheet:url("/osela-demo/showcase/s3.jpg");--rows:400%;--position:66.66666666666667% 66.66666666666667%}
 [data-demo-photo="1048"],article:has(h3>a[href$="/product/1048/"])>div.bg-sand:first-child{--sheet:url("/osela-demo/showcase/s3.jpg");--rows:400%;--position:100% 66.66666666666667%}
 [data-demo-photo="1049"],article:has(h3>a[href$="/product/1049/"])>div.bg-sand:first-child{--sheet:url("/osela-demo/showcase/s3.jpg");--rows:400%;--position:0% 100%}
+
+/* Спільна ширина вітрини, шапки та підвалу. */
+:root { --container-7xl: 100rem; }
+@media (min-width: 80rem) {
+  .max-w-7xl.px-4 { padding-inline: clamp(1rem, calc(5vw - 3rem), 2rem); }
+  main .grid.transition-opacity:has(> article) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 90rem) {
+  main > section:first-child > .bg-brand-soft:has(> h1)::before {
+    background-size: cover;
+    background-position: center 58%;
+  }
+}
