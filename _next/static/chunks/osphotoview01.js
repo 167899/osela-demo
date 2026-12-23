@@ -227,7 +227,7 @@
   .ose-viewer.ose-zoom{cursor:zoom-out}
   .ose-viewer.ose-zoom>img,.ose-viewer.ose-zoom[data-demo-photo]::before,.ose-viewer.ose-zoom>span.absolute{transform:scale(2.15)}
   .ose-viewer.ose-zoom:after{content:"−"!important}
-  .ose-viewer[data-demo-photo]::before{width:min(92%,68dvh);left:50%;top:50%;translate:-50% -50%}
+  .ose-layout .ose-viewer[data-demo-photo]::before,.ose-stage>.ose-viewer[data-demo-photo]::before{position:absolute!important;inset:0!important;margin:auto!important;width:min(92%,68dvh)!important;height:auto!important;aspect-ratio:1!important;translate:none!important}
   html:has(dialog.ose-lightbox[open]){overflow:hidden}
   dialog.ose-lightbox{position:fixed;margin:auto;padding:0;border:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#15191f;color:white}
   dialog.ose-lightbox::backdrop{background:#15191f}
@@ -250,7 +250,7 @@
   .ose-stage>img{width:100%;height:100%;object-fit:contain}
   .ose-stage>.ose-viewer{width:min(96vw,calc(100dvh - 108px));aspect-ratio:1;max-height:none;cursor:default}
   .ose-stage>.ose-viewer:after{display:none}
-  .ose-stage>.ose-viewer[data-demo-photo]::before{width:96%}
+  dialog.ose-lightbox .ose-stage>.ose-viewer[data-demo-photo]::before{width:96%!important}
   .ose-lightbox nav{display:flex;align-items:center;justify-content:center;gap:24px;font-size:14px}
   .ose-lightbox button[hidden]{display:none}
   @media(prefers-reduced-motion:reduce){.ose-viewer>*{transition:none}}
