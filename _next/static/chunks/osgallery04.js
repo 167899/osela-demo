@@ -240,12 +240,19 @@
   .ose-lightbox .ose-stage{position:relative;user-select:none;-webkit-user-select:none}
   .ose-stage[data-many]{cursor:grab}
   .ose-stage[data-many]:active{cursor:grabbing}
-  .ose-lightbox .ose-stage button{position:absolute;bottom:clamp(12px,3vw,32px);z-index:3;width:clamp(46px,5vw,60px);height:clamp(46px,5vw,60px);background:#202831ee;border:2px solid white;box-shadow:0 3px 14px #0004;display:grid;place-items:center;font-size:0}
+  .ose-lightbox .ose-stage button{
+    position:absolute;top:calc(50% - 2px);transform:translateY(-50%);z-index:3;
+    width:clamp(46px,4vw,56px);height:clamp(46px,4vw,56px);padding:0;display:grid;place-items:center;
+    background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(198,215,231,.54));color:#293a48;
+    -webkit-backdrop-filter:blur(16px) saturate(135%);backdrop-filter:blur(16px) saturate(135%);
+    border:1px solid #ffffffd9;box-shadow:inset 0 1px 1px #ffffffcc,0 0 0 1px #364c601c,0 4px 16px #19344a26;
+    transition:background-color .18s,box-shadow .18s
+  }
   .ose-stage button:first-of-type{left:clamp(12px,3vw,32px)}
   .ose-stage button:last-of-type{right:clamp(12px,3vw,32px)}
-  .ose-stage button:before{content:"";width:14px;height:14px;border:solid currentColor;border-width:0 3px 3px 0;transform:translateX(12%) rotate(135deg)}
-  .ose-stage button:last-of-type:before{transform:translateX(-12%) rotate(-45deg)}
-  .ose-lightbox .ose-stage button:is(:hover,:focus-visible){background:#ff8000;color:#15191f}
+  .ose-stage button svg{display:block;pointer-events:none}
+  .ose-lightbox .ose-stage button:is(:hover,:focus-visible){background-color:#fff9;box-shadow:0 0 0 1px #364c6030,0 5px 18px #19344a38}
+  .ose-lightbox .ose-stage button:focus-visible{outline:2px solid #ff8000;outline-offset:3px}
   .ose-lightbox .ose-stage button[hidden]{display:none}
   .ose-stage>img{width:100%;height:100%;object-fit:contain}
   .ose-stage>.ose-viewer{width:min(96vw,calc(100dvh - 108px));aspect-ratio:1;max-height:none;cursor:default}
@@ -280,7 +287,7 @@
     const dialog=document.createElement('dialog');
     dialog.className='ose-lightbox';
     dialog.setAttribute('aria-label','Галерея товару');
-    dialog.innerHTML='<header><strong></strong><button aria-label="Закрити галерею">×</button></header><div class="ose-stage"></div><nav><button aria-label="Попереднє фото">‹</button><span aria-live="polite"></span><button aria-label="Наступне фото">›</button></nav>';
+    dialog.innerHTML='<header><strong></strong><button aria-label="Закрити галерею">×</button></header><div class="ose-stage"></div><nav><button aria-label="Попереднє фото"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 5 8.5 12 15.5 19"/></svg></button><span aria-live="polite"></span><button aria-label="Наступне фото"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 5 15.5 12 8.5 19"/></svg></button></nav>';
     const title=document.querySelector('main h1')?.textContent||'Фото товару';
     dialog.querySelector('strong').textContent=title;
     const stage=dialog.querySelector('.ose-stage');
