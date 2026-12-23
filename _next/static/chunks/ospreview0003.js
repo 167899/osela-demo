@@ -317,8 +317,15 @@
     };
     stage.ontouchstart=e=>{start=!e.target.closest("button")&&e.touches.length===1?e.touches[0].clientX:null};
     stage.ontouchend=e=>{if(start!=null){const delta=e.changedTouches[0].clientX-start;if(Math.abs(delta)>50)draw(delta<0?1:-1)}start=null};
-    dialog.onclose=()=>{dialog.remove();if(frame.isConnected){thumbs[index]?.click();frame.focus({preventScroll:true})}};
+    const token=Date.now();
+    const onBack=()=>{if(dialog.open)dialog.close()};
+    dialog.onclose=()=>{
+      window.removeEventListener('popstate',onBack);
+      if(history.state?.oseGallery===token)history.back();
+      dialog.remove();if(frame.isConnected){thumbs[index]?.click();frame.focus({preventScroll:true})}};
     document.body.append(dialog);draw(0);dialog.showModal();
+    history.pushState({...history.state,oseGallery:token},'',location.href);
+    window.addEventListener('popstate',onBack,{once:true});
   }
   function bindPhoto(){
     const layout=document.querySelector('main > div.grid.gap-6.mt-4');
