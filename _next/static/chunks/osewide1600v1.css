@@ -87,3 +87,6 @@ main>section:first-child>div.bg-brand-soft:has(>h1)>div:last-child>a{padding-inl
     background-position: center 58%;
   }
 }
+
+/* Щільніша сітка лише для карток товарів. */
+main .grid:has(> article.group) { gap: 0.5rem; }
