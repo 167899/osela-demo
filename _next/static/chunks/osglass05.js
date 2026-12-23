@@ -231,6 +231,7 @@
   html:has(dialog.ose-lightbox[open]){overflow:hidden}
   dialog.ose-lightbox{position:fixed;margin:auto;padding:0;border:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#15191f;color:white}
   dialog.ose-lightbox::backdrop{background:#15191f}
+  @media(max-width:767.98px){.fixed>button[aria-expanded].rounded-full.bg-ink:has(>svg.lucide-sparkles){width:48px;height:48px;justify-content:center;gap:0;padding:0;font-size:0}}
   .ose-lightbox[open]{display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden;grid-template-rows:56px minmax(0,1fr) 52px}
   .ose-lightbox>*,.ose-lightbox header strong{min-width:0}
   .ose-lightbox header button{flex:none}
